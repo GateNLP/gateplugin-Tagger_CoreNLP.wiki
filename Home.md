@@ -1,4 +1,4 @@
-# GATE Plugin for using a Stanford CoreNLP server
+# GATE Plugin Tagger_CoreNLP
 
 This plugin for the GATE NLP framework allows to use a Stanford CoreNLP server to
 annotate GATE documents. 
